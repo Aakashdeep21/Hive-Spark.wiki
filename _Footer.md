@@ -1,6 +1,7 @@
 ## Hive Table Command
 Customer Dataset
-``` 
+`
+
 create table hive_spark.customers( 
 customer_id string,
 customer_unique_id string,
@@ -11,4 +12,4 @@ row format delimited
 fields terminated by ','
 tblproperties('skip.header.line.count'='1');
 
-```
+`
