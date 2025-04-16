@@ -1,4 +1,5 @@
-`create table customers(
+`
+create table customers(
 customer_id string,
 customer_unique_id string,
 customer_zip_code_prefix string,
