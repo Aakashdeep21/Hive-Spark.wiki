@@ -18,6 +18,8 @@
 <p class="" data-start="287" data-end="303"><code data-start="287" data-end="303">customer_state</code></p>
 </li>
 </ul>
-![image1](https://github.com/user-attachments/assets/db1a0f3e-250a-4066-b9a3-16c6c8673178)
+
+
+![image1](https://github.com/user-attachments/assets/a8784c06-4cb1-4249-956b-143d24c12e24)
 
 
